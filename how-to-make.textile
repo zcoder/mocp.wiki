@@ -1,0 +1,10 @@
+clone repo
+
+make distclean-recursive
+
+./autogen.sh 
+autoreconf -i --force
+
+./configure --without-cache --disable-cache --disable-debug CC="g++" CFLAGS=""
+make clean
+make all
