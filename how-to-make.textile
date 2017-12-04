@@ -1,4 +1,4 @@
-clone repo
+<pre><code>clone repo
 
 make distclean-recursive
 
@@ -7,4 +7,4 @@ autoreconf -i --force
 
 ./configure --without-cache --disable-cache --disable-debug CC="g++" CFLAGS=""
 make clean
-make all
+make all</code></pre>
